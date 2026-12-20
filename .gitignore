@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.local/
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.log
+*.tsbuildinfo
+*.safetensors
+test-results/
+playwright-report/

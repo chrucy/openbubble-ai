@@ -1,0 +1,6 @@
+.local
+.venv
+dist
+node_modules
+src/sample.json
+package-lock.json
