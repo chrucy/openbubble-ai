@@ -1,0 +1,4 @@
+mlx-vlm==0.8.5
+mlx==0.33.0
+transformers==5.27.1
+Pillow==13.0.0
